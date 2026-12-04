@@ -4,9 +4,8 @@ import BoreholeLog from '../components/BoreholeLog.astro';
 import Logo from '../components/Logo.astro';
 import Contours from '../components/Contours.astro';
 import Skyline from '../components/Skyline.astro';
-import ServiceArt from '../components/ServiceArt.astro';
 import SectorIcon from '../components/SectorIcon.astro';
-import { company, nav, principles, values, services, integrated, sectors, clients, process, quality, frameworks } from '../data/content';
+import { company, nav, principles, values, services, integrated, sectors, clients, process, quality, frameworks, photos } from '../data/content';
 ---
 <Layout title="Tayo Design and Works | Engineering and infrastructure consultants" description="Geotechnical investigations, topographical surveys, environmental and social studies and engineering advisory for infrastructure in Somalia and the wider region.">
 
@@ -44,6 +43,9 @@ import { company, nav, principles, values, services, integrated, sectors, client
         <div class="about-grid">
           <div>
             <h2>Technical knowledge for informed infrastructure decisions.</h2>
+            <figure class="photo wide" style="--c: var(--flag)">
+              <img src={photos.about.src} width={photos.about.width} height={photos.about.height} alt={photos.about.alt} loading="lazy" decoding="async" />
+            </figure>
           </div>
           <div class="body">
             <p class="lede">Established on {company.established}, Tayo Design and Works (TDW) is an engineering and technical consultancy focused on geotechnical investigations, topographical surveying and environmental studies.</p>
@@ -75,7 +77,10 @@ import { company, nav, principles, values, services, integrated, sectors, client
               <p class="intro">{s.intro}</p>
               <ul>{s.scope.map((i) => <li>{i}</li>)}</ul>
             </div>
-            <div class="side"><ServiceArt kind={s.id} />
+            <div class="side">
+            <figure class="photo">
+              <img src={s.photo.src} width={s.photo.width} height={s.photo.height} alt={s.photo.alt} loading="lazy" decoding="async" />
+            </figure>
             <dl>
               <div><dt>Typical deliverables</dt><dd>{s.deliverables}</dd></div>
               {s.extra && <div><dt>{s.extra.label}</dt><dd>{s.extra.text}</dd></div>}
@@ -147,6 +152,9 @@ import { company, nav, principles, values, services, integrated, sectors, client
         <div>
           <h2>Partner with Tayo.</h2>
           <p class="txt">Reliable investigations. Practical recommendations. Responsible development.</p>
+          <figure class="photo wide" style="--c: var(--flag)">
+            <img src={photos.contact.src} width={photos.contact.width} height={photos.contact.height} alt={photos.contact.alt} loading="lazy" decoding="async" />
+          </figure>
           <h3>Our value proposition</h3>
           <p>An integrated approach to site investigations, surveying and environmental studies; a commitment to professional integrity; and a focus on clear, usable technical information that supports sound engineering decisions.</p>
           <h3>Technical partnerships</h3>

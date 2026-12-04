@@ -25,6 +25,7 @@ export const values = ['Technical excellence', 'Professional integrity', 'Safety
 export const services = [
   {
     id: 'geotechnical', color: '#D8C596',
+    photo: { src: '/geotech-field.webp', width: 900, height: 974, alt: 'A field technician records notes beside labelled soil sample bags while a colleague drives a cone penetrometer into the ground' },
     title: 'Geotechnical investigations',
     lead: 'Understanding ground conditions before design and construction.',
     intro: 'Soil and rock characteristics, subsurface risks, and the data behind foundation and pavement decisions.',
@@ -42,6 +43,7 @@ export const services = [
   },
   {
     id: 'surveys', color: '#B8734A',
+    photo: { src: '/survey-gnss.webp', width: 845, height: 1013, alt: 'A surveyor holds a GNSS rover pole while a colleague checks field data on a rugged tablet' },
     title: 'Topographical and land surveys',
     lead: 'Accurate spatial information for planning, design and delivery.',
     intro: 'Dependable spatial information for infrastructure design, land development and construction activities.',
@@ -59,6 +61,7 @@ export const services = [
   },
   {
     id: 'environmental', color: '#7B8388',
+    photo: { src: '/community-consult.webp', width: 1100, height: 658, alt: 'A facilitator takes notes while community members of different ages discuss a project together' },
     title: 'Environmental and social studies',
     lead: 'Responsible infrastructure and sustainable development.',
     intro: 'Environmental and social considerations built into infrastructure planning, with practical mitigation measures.',
@@ -114,3 +117,8 @@ export const quality = [
 ];
 
 export const frameworks = ['ASTM', 'AASHTO', 'British Standards', 'Eurocodes', 'Client environmental and social requirements'];
+
+export const photos = {
+  about: { src: '/team-review.webp', width: 1100, height: 734, alt: 'Three engineers review a site plan together on a vehicle bonnet' },
+  contact: { src: '/partnership.webp', width: 1100, height: 861, alt: 'Two engineers shake hands on site while a colleague works on a laptop behind them' },
+};

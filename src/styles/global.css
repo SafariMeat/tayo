@@ -316,3 +316,10 @@ input, textarea { transition: border-color .2s, outline-color .2s; }
   /* photo grows 80px upward, feet stay on the ground line, and the skyline draws in front of its legs */
   .hero-grid { z-index: 0; }
 }
+
+/* photo panels: transparent cut-outs standing on a deep-teal field, accent line underneath */
+.photo { margin: 0; position: relative; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; aspect-ratio: 5 / 4; padding: 1.25rem 1rem 0; border-radius: 4px 4px 0 0; border-bottom: 6px solid var(--c, var(--flag)); background: radial-gradient(120% 90% at 50% 100%, #24697F 0%, #14485A 55%, #0B2F3A 100%); box-shadow: 0 24px 40px -28px rgba(11,47,58,.7); }
+.photo img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; object-position: bottom center; filter: drop-shadow(0 18px 24px rgba(0,0,0,.3)); }
+.photo.wide { aspect-ratio: 3 / 2; margin-top: 2.5rem; }
+.contact .photo.wide { aspect-ratio: 4 / 3; margin-top: 2rem; }
+@media (max-width: 720px) { .photo, .photo.wide, .contact .photo.wide { aspect-ratio: 4 / 3.4; } }
